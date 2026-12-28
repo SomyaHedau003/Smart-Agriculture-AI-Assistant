@@ -168,6 +168,8 @@ Training uses augmentation, class balancing, label smoothing, freeze-then-fine-t
 - Similarity threshold: 0.45
 - Retrieval type: semantic search over existing Q&A records, not generative LLM fine-tuning
 
+![Farming Assistant result](docs/screenshots/farming-assistant-result.png)
+
 ## Project structure
 
 ```text
