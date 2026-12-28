@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+onnxruntime
+faiss-cpu
+sentence-transformers
+pydantic

@@ -1,0 +1,1 @@
+{"dependencies":{"@vitejs/plugin-react":"latest","react":"latest","react-dom":"latest","vite":"latest"},"devDependencies":{},"name":"smart-agriculture-v2-frontend","private":true,"scripts":{"build":"vite build","dev":"vite --host 0.0.0.0","preview":"vite preview --host 0.0.0.0"},"type":"module","version":"0.1.0"}

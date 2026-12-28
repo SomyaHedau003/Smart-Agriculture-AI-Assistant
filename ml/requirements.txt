@@ -1,0 +1,10 @@
+torch
+torchvision
+scikit-learn
+pandas
+numpy
+pillow
+onnx
+onnxruntime
+faiss-cpu
+sentence-transformers
